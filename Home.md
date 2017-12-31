@@ -1,1 +1,1 @@
-![GEO Database diagrams](http://itsallearth.com/images/geoDBdiagrams.JPG)Welcome to the Geo Database Schema wiki!
+![GEO Database diagrams]Welcome to the Geo Database Schema wiki!(http://itsallearth.com/images/geoDBdiagrams.JPG)
